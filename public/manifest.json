@@ -1,0 +1,16 @@
+{
+  "name": "NexusSwap - Decentralized Exchange",
+  "short_name": "NexusSwap",
+  "description": "Next-generation decentralized exchange with lightning-fast swaps and deep liquidity.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
